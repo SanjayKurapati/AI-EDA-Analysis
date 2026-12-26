@@ -1,0 +1,10 @@
+"""Bounded indexing and embedding limits."""
+RAG_MAX_CHUNKS = 1000
+
+RAG_MAX_CHARS = 6000
+
+RAG_BATCH_CHARS = 100000
+
+RAG_BATCH_ITEMS = 64
+
+RAG_METADATA_BUDGET = 240

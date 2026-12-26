@@ -1,0 +1,35 @@
+:root {
+    --bg:#212121;
+    --panel:#171717;
+    --panel2:#2f2f2f;
+    --text:#ececec;
+    --muted:#a0a0a0;
+    --border:#3f3f3f;
+    --accent:#10a37f;
+}
+html, body, [class*="css"] { font-family: Arial, sans-serif; }
+.stApp { background:var(--bg); color:var(--text); }
+[data-testid="stSidebar"] { background:var(--panel); border-right:1px solid #303030; }
+[data-testid="stSidebar"] > div:first-child { padding-top:1rem; }
+.hero-title { font-size:1.35rem; font-weight:600; color:var(--text); margin:0 0 2px 0; }
+.hero-sub { font-size:.82rem; color:var(--muted); margin:0 0 18px 0; }
+.section-header { font-size:1rem; font-weight:600; color:var(--text); margin:22px 0 12px; }
+.metric-card { background:var(--panel2); border:1px solid var(--border); border-radius:10px; padding:14px; text-align:center; }
+.metric-val { font-size:1.45rem; font-weight:600; color:var(--text); }
+.metric-label { font-size:.72rem; color:var(--muted); margin-top:3px; }
+.banner { padding:9px 12px; border-radius:8px; margin:8px 0; font-size:.82rem; }
+.banner-info { background:#2a2a2a; border:1px solid var(--border); color:#cfcfcf; }
+.banner-warn { background:#302b20; border:1px solid #594b2b; color:#e7c979; }
+.banner-success { background:#1d3029; border:1px solid #315a4b; color:#9ad8c2; }
+[data-testid="stFileUploader"] { border:1px dashed #555 !important; border-radius:9px; background:#242424; }
+.stTabs [data-baseweb="tab-list"] { background:transparent; border-bottom:1px solid #383838; gap:0; }
+.stTabs [data-baseweb="tab"] { color:#999; font-size:.82rem; padding:10px 14px; }
+.stTabs [aria-selected="true"] { color:#fff !important; border-bottom:2px solid var(--accent); }
+.stButton > button { background:#2f2f2f; color:#eee; border:1px solid #444; border-radius:8px; }
+.stButton > button:hover { background:#3a3a3a; border-color:#555; }
+.stTextInput input { background:#2f2f2f !important; color:#eee !important; border:1px solid #4a4a4a !important; border-radius:10px !important; }
+[data-testid="stDataFrame"] { border:1px solid #383838; border-radius:8px; }
+.chat-user { background:#2f2f2f; border-radius:12px; padding:11px 14px; margin:10px 0 10px 12%; color:#eee; font-size:.92rem; line-height:1.55; }
+.chat-ai { background:transparent; border:0; border-radius:0; padding:8px 14px; margin:10px 12% 10px 0; color:#eee; font-size:.94rem; line-height:1.65; }
+.chat-label { font-size:.7rem; color:#888; margin-bottom:3px; }
+hr { border-color:#383838; }
